@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Rahma Fitri Noviyanti</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background: #2c3e50;
+      padding: 1rem;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    header nav {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+    }
+    header nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    header nav a:hover {
+      color: #1abc9c;
+    }
+    section {
+      padding: 4rem 10%;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      border-bottom: 2px solid #1abc9c;
+      display: inline-block;
+      margin-bottom: 1rem;
+      color: #2c3e50;
+    }
+    .skills, .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+    }
+    .card {
+      background: #fff;
+      padding: 1rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    footer {
+      background: #2c3e50;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+    @media(max-width:768px){
+      header nav {
+        flex-direction: column;
+        gap: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="#about">Home</a>
+      <a href="#education">Education</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Halo, saya <strong>Rahma Fitri Noviyanti</strong>, mahasiswa Manajemen di UPN Veteran Jakarta dengan minat pada bidang Sumber Daya Manusia dan Hubungan Eksternal. Saya memiliki pengalaman organisasi, kepanitiaan, serta magang, dengan fokus pada komunikasi, manajemen tim, dan pengembangan organisasi.</p>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <ul>
+      <li><b>Universitas Pembangunan Nasional Veteran Jakarta</b> – S1 Manajemen (2023 – sekarang), IPK 3.76/4.00</li>
+      <li><b>SMK Bina Bangsa</b> – Otomatisasi Tata Kelola Perkantoran (2020 – 2023), Nilai 86.35/100</li>
+    </ul>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="card">
+      <h3>Internship – Politeknik Keuangan Negara STAN</h3>
+      <p>Agustus 2022 – September 2022</p>
+      <p>Mengelola administrasi dan laporan penjaminan mutu, mendata lebih dari 70 partisipan, serta mendokumentasikan rapat.</p>
+    </div>
+    <div class="card">
+      <h3>Vice Project Officer – STVJ Dance Competition 2025</h3>
+      <p>Bertanggung jawab atas koordinasi tim, logistik, dan komunikasi dengan sponsor serta vendor.</p>
+    </div>
+    <div class="card">
+      <h3>Sekretaris – Seni Tari Veteran Jakarta</h3>
+      <p>Mengelola surat, arsip, notulensi, serta penyusunan laporan pertanggungjawaban kegiatan.</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="card"><b>Soft Skills</b><br>Communication, Problem Solving, Adaptability, Time Management</div>
+      <div class="card"><b>Hard Skills</b><br>Microsoft Office, Canva, CapCut, Google Suites, Negotiation</div>
+      <div class="card"><b>Languages</b><br>Bahasa Indonesia & English</div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects & Achievements</h2>
+    <div class="projects">
+      <div class="card">STVJ Dance Competition 2025 – Berhasil menarik >160 peserta.</div>
+      <div class="card">Dies Natalis STVJ ke-32 – Efisiensi logistik & anggaran.</div>
+      <div class="card">PKM Riset Sosial Humaniora – Lolos tingkat fakultas.</div>
+      <div class="card">Juara 1 akademik SMK selama 3 tahun.</div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>📍 Tangerang Selatan</p>
+    <p>📞 0895613227521</p>
+    <p>✉️ <a href="mailto:rahmafitrinoviyanti@gmail.com">rahmafitrinoviyanti@gmail.com</a></p>
+    <p>🔗 <a href="https://www.linkedin.com/in/rahma-fitri-noviyanti" target="_blank">LinkedIn</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Rahma Fitri Noviyanti</p>
+  </footer>
+</body>
+</html>
